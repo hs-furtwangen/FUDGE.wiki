@@ -20,7 +20,7 @@ In addition to the standard model, with FUDGE it is also possible to broadcast a
 # Example
 For further explanation, consider the following scenario: in a game the player sees a control panel with three buttons dimly lit. Pressing one button (e.g. by mouseclick) highlights that one while the others turn completely dark. Using a proper hierarchy of nodes, script components and the event system, this is one way to easily and safely achieve that:
 
-<p align="center"><img src="../blob/main/Documentation/Design/Event.svg"/></p>
+<p align="center"><img src="../blob/main/Documentation/Design/Event.svg?raw=1"/></p>
 
 At the start of the program (not depicted), the scripts register handlers for the click-event in the target- and bubbling-phase at their container nodes, the buttons additionally for the custom "off"-event in the capture-phase.   
 - When a user clicks a button (0), 

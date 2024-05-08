@@ -5,7 +5,7 @@ This is purely diffuse light equally distributed in space without any direction,
 
 # Directional
 Parallel light without any attenuation or origin, like the sunlight on a cloudless day. Only the rotation of the pivot matrix is evaluated to define the direction.
-<img align="right" src="../blob/main/Documentation/Design/LightPivot.svg"/>
+<img align="right" src="../blob/main/Documentation/Design/LightPivot.svg?raw=1"/>
 
 # Point
 Light shining in all directions from a single point in space, like from a light bulb or a candle. The light has limited range with an intensity decreasing linearly from 1 in the center to 0 at the perimeter of a sphere. The sphere may be unequally scaled to form an oval or a disc, which allows for visible rotation. The pivot matrix defines location, scaling and rotation of that sphere.

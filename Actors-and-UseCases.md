@@ -22,4 +22,4 @@ Creator Community|Everybody should be able to use FUDGE to create games and inte
 User|This is the least important of the significant actors. Of course, FUDGE games must be playable and interactive applications usable. But user experience is not the focus
 
 # Use Cases  
-<div align="center"><img src="../blob/main/Documentation/Design/UseCasesOverview.svg"/></div>  
+<div align="center"><img src="../blob/main/Documentation/Design/UseCasesOverview.svg?raw=1"/></div>  

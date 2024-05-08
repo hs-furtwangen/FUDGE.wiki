@@ -12,7 +12,7 @@ Then some components do both, an example being ComponentMesh. It ties an existin
 
 The following diagram displays the relationship of components, [node](Graph)s and [[resource]]s.
 <p align="center">
-<img src="../blob/main/Documentation/Design/Component.svg"/>
+<img src="../blob/main/Documentation/Design/Component.svg?raw=1"/>
 </p>
 
 # ComponentScript
