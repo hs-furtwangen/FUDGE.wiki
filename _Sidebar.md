@@ -1,4 +1,4 @@
-## [Home](https://github.com/JirkaDellOro/FUDGE/wiki)   
+## [Home](wiki)   
 ## Overview   
 1. [[Motivation]]
 1. [[Actors and UseCases]]
