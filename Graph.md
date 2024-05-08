@@ -5,7 +5,7 @@ Edges are not separate entities in FUDGE, but simply references to children and 
 
 Such a structure may be depicted as a tree.  
 
-<div align="center"><img src="../Documentation/Design/Graph.svg"/></div>
+<div align="center"><img src="../blob/main/Documentation/Design/Graph.svg"/></div>
 
 # Purpose
 Nodes contain all properties and methods to safely build such a tree. There must not be a child of a node referencing a different node as its parent. A node also contains a list of [[component]]s that are attached to it, which actually comprise the information about visual and audible parts of the scene as well as behaviors of those and more. A node without [[component]]s may simply serve to group its children.

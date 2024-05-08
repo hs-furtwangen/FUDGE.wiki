@@ -13,7 +13,7 @@ This is the minimal setup. Each client establishes a websocket connection to the
 ## 2. Websocket to server and WebRTC mesh
 In addition to 1. The server acts as so called signalling server and manages the establishment of WebRTC connections between the clients. In a mesh, each client is connected to each other client, so the number of connections increases exponentially with the number of clients.
 
-![alt](../Documentation/Design/NetTopology.svg)  
+![alt](../blob/main/Documentation/Design/NetTopology.svg)  
 
 ## 3. Server hosting application specific information
 The server can be extended to host application specific information and do calculations that the clients then don't need to. This way the server has reliable data for all clients and code is not public.
