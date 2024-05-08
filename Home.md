@@ -8,4 +8,4 @@ FUDGE is a lightweight open-source game engine and editor created for educating 
 
 Browse through this Wiki before you dive deeper into FUDGE. Learn about the motivations, guidelines and concepts that thrive the development of FUDGE. Then it'll be much easier to understand the details.
 
-Further and detailed documentation can be found in the API references linked to from the [FUDGE starting page](https://jirkadelloro.github.io/FUDGE#folders).
+Further and detailed documentation can be found in the API references linked to from the [FUDGE starting page](/README.md).
