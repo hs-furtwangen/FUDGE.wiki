@@ -49,8 +49,8 @@
 1. [[Editor on Mac and Linux]]
 
 ## Appendix  
-1. [Coding Style](https://github.com/JirkaDellOro/FUDGE/wiki/Coding-Style)   
-1. [Tips](https://github.com/JirkaDellOro/FUDGE/wiki/Tips)   
+1. [Coding Style](Coding-Style)   
+1. [Tips](Tips)   
 1. [Online Ressources](https://github.com/JirkaDellOro/FUDGE/wiki/Online-Ressources)  
-1. [Project, Versioning, Releases](https://github.com/JirkaDellOro/FUDGE/wiki/Project,-Versioning,-Releases)
-1. [Build and Deployment](https://github.com/JirkaDellOro/FUDGE/wiki/Build-and-Deployment)
+1. [Project, Versioning, Releases](Project,-Versioning,-Releases)
+1. [Build and Deployment](Build-and-Deployment)
