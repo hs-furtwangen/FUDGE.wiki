@@ -9,7 +9,7 @@ Teacher|Teachers use FUDGE to educate students in design and development of game
 User|Users use FUDGE, or parts thereof, to use interactive applications and play games created with FUDGE
 
 # Actors  
-<div align="center"><img src="../blob/development/Documentation/Design/Actors.svg"/></div>  
+<div align="center"><img src="../Documentation/Design/Actors.svg"/></div>  
 
 Actors|Usage
 ---|---
@@ -22,4 +22,4 @@ Creator Community|Everybody should be able to use FUDGE to create games and inte
 User|This is the least important of the significant actors. Of course, FUDGE games must be playable and interactive applications usable. But user experience is not the focus
 
 # Use Cases  
-<div align="center"><img src="../blob/development/Documentation/Design/UseCasesOverview.svg"/></div>  
+<div align="center"><img src="../Documentation/Design/UseCasesOverview.svg"/></div>  

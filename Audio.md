@@ -19,6 +19,6 @@ Serves to set the spatial location and orientation of the reception of the audio
 # Example
 Consider a scene with the players avatar having a conversation with an NPC in a threedimensional environment. A simplified diagram explaining the connection between the FUDGE-graph with its nodes and components and the AudioContext controlled by it may look like this.
 
-<div align="center"><img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Design/Audio.svg"/></div>
+<div align="center"><img src="../Documentation/Design/Audio.svg"/></div>
 
 The players avatar has a ComponentAudioListener attached, since the player should hear what the avatar hears. It also contains a ComponentAudio to play the question to ask the NPC. This component controls a source-node in the AudioContext to play the audiodata, and a panner-node to locate the audio in the world. Since its in the same spot as the listener, its gain may be reduced a bit using the gain node. The NPC uses the audio-resource called "answer" in the same manner, here probably with full gain, since it's located further away from the avatar and the NPC needs to yell. The audiocontext mixes both audiosignals, applies a master gain and sends the result to the speakers.

@@ -16,7 +16,7 @@ Also known as ball and socket. The rigidbodies can freely rotate around the anch
 ## Universal
 Like spherical, but the torque transmits between the rigidbodies.(d)
 
-<img src="https://github.com/JirkaDellOro/FUDGE/blob/development/Documentation/Joints.jpg"/>  
+<img src="../Documentation/Design/Joints.jpg"/>  
 <br/>
 <sub>Source: https://www.researchgate.net/publication/277332478_State_of_the_Art_in_Prosthetic_Wrists_Commercial_and_Research_Devices.<br/>
 Permission granted by Dr. Ad Spiers</sub>
