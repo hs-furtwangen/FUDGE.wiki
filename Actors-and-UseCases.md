@@ -9,7 +9,7 @@ Teacher|Teachers use FUDGE to educate students in design and development of game
 User|Users use FUDGE, or parts thereof, to use interactive applications and play games created with FUDGE
 
 # Actors  
-<div align="center"><img src="../Documentation/Design/Actors.svg"/></div>  
+<div align="center"><img src="Documentation/Design/Actors.svg"/></div>  
 
 Actors|Usage
 ---|---
