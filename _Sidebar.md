@@ -51,6 +51,6 @@
 ## Appendix  
 1. [Coding Style](Coding-Style)   
 1. [Tips](Tips)   
-1. [Online Ressources](https://github.com/JirkaDellOro/FUDGE/wiki/Online-Ressources)  
+1. [Online Ressources](Online-Ressources)  
 1. [Project, Versioning, Releases](Project,-Versioning,-Releases)
 1. [Build and Deployment](Build-and-Deployment)
