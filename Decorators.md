@@ -7,7 +7,7 @@ The `@enumerable()` decorator can be used to mark a getter in a class as enumera
 Apply the decorator to both a class's getter method and the class itself to make the getter an enumerable property of the class.
 
 ### Example
-The decorator is used on the `size` getter to make it visible in the editor. To allow changes to the `size`, a corresponding setter is defined. If the setter is omitted, the property will be read-only.
+The decorator is used on the `size` getter to make it appear in the editor. To allow changes to the `size`, a corresponding setter is defined. If the setter is omitted, the property will be read-only.
 ```typescript
 // apply the decorator to the class.
 @FudgeCore.enumerable
