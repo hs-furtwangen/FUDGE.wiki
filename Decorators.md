@@ -61,12 +61,12 @@ export class SomeScript extends FudgeCore.ComponentScript {
 
 Multiple decorators can be applied to the same property. For example, a getter can be both made enumerable and have its meta-type specified.
 ```typescript
-@enumerable
+@enumerable // mark class for enumerable
 export class Material extends Mutable implements SerializableResource {
   #coat: Coat;
 
-  @type(Coat)
-  @enumerable
+  @type(Coat) // decorate type
+  @enumerable // make enumerable
   public get coat(): Coat {
     return this.#coat;
   }
