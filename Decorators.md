@@ -28,17 +28,47 @@ export class SomeScript extends FudgeCore.ComponentScript {
 ```
 
 ## `@type`
-The `@type(_constructor)` decorator can be used to specify the type (constructor) of an attribute in a class's metadata. This allows the intended type of an attribute to be known at runtime (by the editor). An attribute with a decorated type will always show up in the editor even if its value is undefined. Additionally decorated non primitve types become valid drop targets in the editor.
+The `@type(_constructor)` decorator can be used to specify the type (constructor) of an attribute in a class's metadata. This allows the intended type of an attribute to be known at runtime (by the editor). An attribute with a decorated type will always show up in the editor even if its value is undefined. Additionally decorated non primitve types become valid drop targets in the editor. This can be used to allow dropping of resources or nodes onto attributes to create a reference.
+
+**Note**: Attributes with a specified meta-type will always be included in mutators, regardless of their type. Objects that are not of type `Mutable` will be displayed via their `toString` method in the editor.
 
 ### Usage
-The @type decorator can be applied to class properties to associate them with a specific type. This helps the engine maintain metadata about the type, useful in scenarios such as mutator handling.
+Apply the decorator to an attribute (getter, field or accessor) within a class.
 
-### Examples
-Size will show up as editable even though its value is undefined.
+### Example: Undefined value
+The `size` will show up as editable even though its value is undefined.
 ```typescript
 export class SomeScript extends FudgeCore.ComponentScript {
-  // apply decorator with the Number type
+  // decorate the Number type
   @FudgeCore.type(Number)
   public size: number;
+}
+```
+
+### Example: Node reference
+
+The `ref` will show up as a drop target on which a node can be dropped to set it. This allows for configuring references to other nodes within in the same graph via the editor.
+
+```typescript
+export class SomeScript extends FudgeCore.ComponentScript {
+  // decorate the Node type
+  @FudgeCore.type(Node)
+  public ref: Node;
+}
+```
+
+## Combining decorators
+
+Multiple decorators can be used on the same property. For example a getter can be made enumerable aswell as have its meta-type specified.
+```typescript
+@enumerable
+export class Material extends Mutable implements SerializableResource {
+  #coat: Coat;
+
+  @type(Coat)
+  @enumerable
+  public get coat(): Coat {
+    return this.#coat;
+  }
 }
 ```
