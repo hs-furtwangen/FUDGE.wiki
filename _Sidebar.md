@@ -19,6 +19,7 @@
 1. [[Control]]
 1. [[Mutation]]
 1. [[Serialization]]
+1. [[Decorators]]
 1. [[Animation]]
 1. [[Project]]
 1. [[Recycler]]
