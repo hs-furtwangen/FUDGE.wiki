@@ -1,10 +1,10 @@
 Decorators are a way to add metadata or modify the behavior of certain classes and class members. This metadata helps in functionalities like mutator generation and runtime type handling. Currently, two key decorators are used in the engine: @enumerable and @type.
 
 ## `@enumerable`
-The `@enumerable` decorator is used to mark class getters as enumerable. This causes the getters to be included in mutators and subsequently be displayed in the editor.
+The `@enumerable` decorator can be used to mark a getter in a class as enumerable. This causes the getter to be included in mutators and subsequently be displayed in the editor.
 
 ### Usage
-Apply the decorator to a class's getter method awsell as the class to make the getter an enumerable property of the class.
+Apply the decorator to a class's getter method aswell as the class itself to make the getter an enumerable property of the class.
 
 ### Example
 The decorator is used on the size getter to make it visibile in the editor. To also allow changes to the size a corresponding setter is defined. If the setter is omitted the property will be readonly.
