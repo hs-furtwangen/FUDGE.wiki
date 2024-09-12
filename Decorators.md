@@ -52,8 +52,8 @@ The `ref` attribute will appear as a drop target where a node can be dropped to 
 ```typescript
 export class SomeScript extends FudgeCore.ComponentScript {
   // decorate the Node type
-  @FudgeCore.type(Node)
-  public ref: Node;
+  @FudgeCore.type(FudgeCore.Node)
+  public ref: FudgeCore.Node;
 }
 ```
 
