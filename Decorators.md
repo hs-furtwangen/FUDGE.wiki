@@ -47,7 +47,7 @@ export class SomeScript extends FudgeCore.ComponentScript {
 
 ### Example: Resource/Node reference
 
-The `ref` attribute will appear as a drop target where a node can be dropped to set it. This allows for configuring references to other nodes within the same graph via the editor. For information on how to serialize/deserialize the reference check [[Serialization#serializing-references]].
+The `ref` attribute will appear as a drop target where a node can be dropped to set it. This allows for configuring references to other nodes within the same graph via the editor. For information on how to serialize/deserialize the node reference, check [[Serialization#serializing-references]].
 
 ```typescript
 export class SomeScript extends FudgeCore.ComponentScript {
