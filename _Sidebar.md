@@ -3,7 +3,7 @@
 1. [[Motivation]]
 1. [[Actors and UseCases]]
 1. [[General Guidelines]]
-1. [[Changelog]]
+<!-- 1. [[Changelog]] -->
 
 ## Core  
 1. [[Graph]]
