@@ -26,6 +26,8 @@ simple-log
 log-file=/var/log/turn/turnserver.log
 proc-user=turnserver
 proc-group=turnserver
+listening-port=3478
+tls-listening-port=5349
 ```
 
 ### Node.js FUDGE
