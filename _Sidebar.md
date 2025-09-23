@@ -1,4 +1,5 @@
-## [[Home]]   
+[[Home]]
+# Documentation   
 ## Overview   
 1. [[Motivation]]
 1. [[Actors and UseCases]]
@@ -46,6 +47,15 @@
 ## Aid
 1. [[State Machine]]
 
+# Code Reference
+Refer to the following documentation and references for in-depth information about different modules of FUDGE:
+- [Core](https://hs-furtwangen.github.io/FUDGE/Documentation/Reference/Core/modules/FudgeCore.html)
+- [UserInterface](https://hs-furtwangen.github.io/FUDGE/Documentation/Reference/UserInterface/modules/FudgeUserInterface.html)
+- [Aid](https://hs-furtwangen.github.io/FUDGE/Documentation/Reference/Aid/modules/FudgeAid.html)
+- [Net](https://hs-furtwangen.github.io/FUDGE/Documentation/Reference/Net/index.html)
+- [OIMO.js](https://github.com/lo-th/Oimo.js)
+
+# Miscellaneous
 ## Troubleshooting
 1. [[Textures on Mac]]
 1. [[Editor on Mac and Linux]]
