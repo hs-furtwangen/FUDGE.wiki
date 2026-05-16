@@ -1,6 +1,8 @@
-Joints link rigidbodies together and restrict their movement relative to each other to specific degrees of freedom and ranges. Additionally, they define spring and damping forces to lead the bodies into resting positions and also forces breaking the joint when limits are exceeded.
+Joints link rigidbodies together and restrict their movement relative to each other to specific degrees of freedom and ranges. Additionally, they define spring and damping forces to lead the bodies into resting positions and also forces breaking the joint when limits are exceeded. Joints are extensions of [[Component]], so they are actually attached to nodes that already have a rigidbody attached. 
 
-Joints are extensions of [[Component]], so they are actually attached to nodes that already have a rigidbody attached. To connect nodes in the editor using joints, the node to connect must be a child of the anchor node. The connection is then defined via the name of the child node. Via scripting, it may be possible to use joints without attaching them to a node.
+To connect nodes in the editor using joints, the node to connect must be a child of the anchor node. The connection is then defined via the name of the child node. Via scripting, it may be possible to use joints without attaching them to a node.
+
+When setting up a joint via code, the rigidbodies will be connected in their current positions. Make sure that their world matrices have been calculated either by rendering branch or by a call to `Render.prepare(...)`. Joints set up via code do not necessarily need to be attached as components to a specific node, since they actually can exist independently in the physics world (to be verified).
 
 # Types
 
