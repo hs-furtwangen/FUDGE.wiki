@@ -1,6 +1,7 @@
-# Shadow Mapping
-
 FUDGE uses a technique called *shadow mapping* to render real-time shadows. 
+
+## Shadow Mapping
+
 The scene is first rendered from the perspective of a light, storing the depth of the closest surfaces in a texture called a *shadow map*. When rendering the scene from the camera's perspective, each fragment's depth relative to the light is compared to the stored depth. If it lies behind another surface, it is in shadow.
 
 ## Artifacts and Bias
