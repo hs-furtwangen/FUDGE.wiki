@@ -1,1 +1,1 @@
-Decorators are a way to add metadata or modify the behavior of classes and class members. This metadata influences functionalities such as mutator generation and runtime type handling. The following decorators are avaiblable within the FudgeCore:
+Decorators are a way to add metadata or modify the behavior of classes and class members. 
