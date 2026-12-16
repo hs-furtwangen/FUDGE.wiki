@@ -17,6 +17,7 @@
 1. [[Time]]
 1. [[Loop]]
 1. [[Light]]
+1. [[Shadow]]
 1. [[Control]]
 1. [[Mutation]]
 1. [[Serialization]]
